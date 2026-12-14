@@ -1,0 +1,25 @@
+{
+  "settings": {
+    "focus": { "label": "Focus block (minutes)", "description": "Default study duration in Timed mode." },
+    "short_break": { "label": "Short break (minutes)", "description": "Duration of short breaks." },
+    "long_break": { "label": "Long break (minutes)", "description": "Duration of long breaks." },
+    "long_every": { "label": "Long break after N focus blocks", "description": "0 disables long breaks and cycle dots." },
+    "dnd": { "label": "Silence notifications while studying", "description": "Enable Noctalia Do Not Disturb during focus blocks." },
+    "overlay": { "label": "Full-screen break screen", "description": "Cover all monitors during breaks so you step away." },
+    "sound": { "label": "Chime when a timed block ends", "description": "Play an alarm sound at the end of timed blocks." },
+    "notify": { "label": "Desktop notification when a block ends", "description": "Send a notification on phase completion." },
+    "auto_start_break": { "label": "Auto-start break when focus ends", "description": "Automatically begin the break countdown." },
+    "auto_start_focus": { "label": "Auto-start focus when break ends", "description": "Automatically begin the next focus block." },
+    "stale_after": { "label": "Drop stale restored blocks (minutes)", "description": "Ignore restored timed blocks that ended longer ago than this." }
+  },
+  "notify": {
+    "focus_done_title": "Focus complete",
+    "focus_done_short": "Short break — {duration}",
+    "focus_done_long": "Long break — {duration}",
+    "break_done_title": "Break over",
+    "break_done_body": "Next: {duration} focus",
+    "silence": "Silence",
+    "skip": "Skip",
+    "start": "Start"
+  }
+}

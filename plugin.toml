@@ -1,0 +1,126 @@
+id = "sphyr/pomodoro"
+name = "Pomodoro"
+version = "1.2.0"
+plugin_api = 60
+author = "sphyr"
+license = "MIT"
+dependencies = []
+icon = "clock"
+tags = ["productivity", "time", "pomodoro"]
+description = "Timed & Freedom Pomodoro timer with full-screen break overlay, auto DND, weekly streaks, earned freezes (10-300 tiers), 16-week heatmap, and a tagged Taskpad with 30-day tag analytics."
+
+[[setting]]
+key = "focus"
+type = "int"
+label_key = "settings.focus.label"
+description_key = "settings.focus.description"
+default = 25
+min = 1
+max = 720
+
+[[setting]]
+key = "shortBreak"
+type = "int"
+label_key = "settings.short_break.label"
+description_key = "settings.short_break.description"
+default = 5
+min = 1
+max = 180
+
+[[setting]]
+key = "longBreak"
+type = "int"
+label_key = "settings.long_break.label"
+description_key = "settings.long_break.description"
+default = 15
+min = 1
+max = 240
+
+[[setting]]
+key = "longEvery"
+type = "int"
+label_key = "settings.long_every.label"
+description_key = "settings.long_every.description"
+default = 4
+min = 0
+max = 12
+
+[[setting]]
+key = "dnd"
+type = "bool"
+label_key = "settings.dnd.label"
+description_key = "settings.dnd.description"
+default = true
+
+[[setting]]
+key = "overlay"
+type = "bool"
+label_key = "settings.overlay.label"
+description_key = "settings.overlay.description"
+default = true
+
+[[setting]]
+key = "sound"
+type = "bool"
+label_key = "settings.sound.label"
+description_key = "settings.sound.description"
+default = true
+
+[[setting]]
+key = "notify"
+type = "bool"
+label_key = "settings.notify.label"
+description_key = "settings.notify.description"
+default = true
+
+[[setting]]
+key = "autoStartBreak"
+type = "bool"
+label_key = "settings.auto_start_break.label"
+description_key = "settings.auto_start_break.description"
+default = true
+
+[[setting]]
+key = "autoStartFocus"
+type = "bool"
+label_key = "settings.auto_start_focus.label"
+description_key = "settings.auto_start_focus.description"
+default = false
+
+[[setting]]
+key = "staleAfter"
+type = "int"
+label_key = "settings.stale_after.label"
+description_key = "settings.stale_after.description"
+default = 30
+min = 1
+max = 1440
+
+[[service]]
+id = "service"
+entry = "service.luau"
+
+[[widget]]
+id = "widget"
+entry = "widget.luau"
+
+[[panel]]
+id = "panel"
+entry = "panel.luau"
+width = 520
+height = 600
+placement = "attached"
+position = "auto"
+open_near_click = true
+
+[[layer]]
+id = "break-screen"
+entry = "layer.luau"
+layer = "overlay"
+anchors = ["top", "bottom", "left", "right"]
+width = 0
+height = 0
+exclusive_zone = -1
+click_through = false
+keyboard = "exclusive"
+output = "all"
